@@ -2,12 +2,17 @@ Welcome to the WB_capstone wiki!
 
 Capstone Project Idea #1
 
-There is a common perception that Merger and Acquisition (M&A) deals are not usually successful.  There is not a consistent assessment of this data readily available for the public.  This capstone will be the analysis of the top 20 international and U.S. Merger and Acquisition (M & A) transactions over the last decade. Key indices/data will be compared before the M&A transaction and then annually after the transaction.  Here are the initial indices/data that will be compared to determine general success:
+There is a common perception that Merger and Acquisition (M&A) deals are not usually long-term successes.  There are not easily accessible and transparent assessments of this data readily available to the public.  This capstone will be the analysis of the top 10 U.S. publicly traded company merger and acquisition (M&A) transactions over the last decade. Key indices/data will be compared before the M&A transaction and then annually after the transaction.  Here are the initial indices/data that will be compared to determine general success of the M&A transactions and sources:
 
-1. Stock Price/https://www.quandl.com/data/EOD-End-of-Day-US-Stock-Prices
-2. Earnings per share (EPS)
-3. Operating Margin
-4. EBITDA
+1. Value of M&A Transactions in the U.S. (statista.com)
+2. Stock Price (https://www.quandl.com/data/EOD-End-of-Day-US-Stock-Prices/US historical stock prices with earnings data
+   20 years of NASDAQ, NYSE, & AMEX daily stock prices - Kaggle)
+3. Revenue (SEC Public Dataset)
+4. Earnings per share (US historical stock prices w/ earnings data 20 years of daily stock prices - Kaggle)
+5. Operating Margin (SEC Public Dataset)
+6. EBITDA (SEC Public Dataset)
+
+Although overall business models may change and it is not a perfect assessment, the general success/growth or opposite result should be apparent. 
 
 Capstone Project Idea #2
 
